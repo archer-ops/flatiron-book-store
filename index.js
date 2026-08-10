@@ -19,7 +19,7 @@ const books = [
         author: "Robert Kiyosaki",
         price: 25.65
     }
-];
+ ];
 
  const bookList = document.getElementById("book-list");
  books.forEach(function(book) {
