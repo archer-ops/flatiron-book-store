@@ -21,16 +21,18 @@ const books = [
     }
 ];
 
- const bookList = document.getElementById("book list");
- books.forEach(function(book){
+ const bookList = document.getElementById("book-list");
+ books.forEach(function(book) {
+
     const bookCard = document.createElement("div");
 
-    bookCard.classList.add("book card");
+    bookCard.classList.add("book-card");
 
     bookCard.innerHTML = 
     "<h2>" + book.title + "</h2>" +
     "<p>author: " + book.author + "</p>"
-    "<p>price: $" + book.price + "</p>";
+    "<p>price: $" + book.price + "</p>" 
+    ;
 
     bookList.appendChild(bookCard);
 

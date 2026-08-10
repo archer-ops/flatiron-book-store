@@ -11,22 +11,22 @@ header {
     padding: 30px;
 
 }
-book list {
+#book-list {
     display: grid;
     padding: 30px;
     gap: 20px;
     grid-template-columns: repeat(auto-fit, minmax(220px));
 }
-.book card{
+.book-card{
     background-color:#ffff;
     padding: 25px;
     border-radius: 15px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
-.book card h2 {
+.book-card h2 {
     margin-top: 0;
 
 }
-.book card p {
+.book-card p {
     color: #555;
 }
